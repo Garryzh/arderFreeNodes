@@ -1,5 +1,5 @@
 {
-  "total": 9239,
+  "total": 4924,
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt",
@@ -8,17 +8,20 @@
     },
     {
       "url": "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "count": 0
     },
     {
       "url": "https://raw.githubusercontent.com/WLget/V2Ray_configs_64/refs/heads/master/ConfigSub_list.txt",
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "count": 0
     },
     {
       "url": "https://raw.githubusercontent.com/clashv2ray-hub/v2rayfree/refs/heads/main/v2ray.txt",
-      "ok": true,
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "count": 0
     },
     {
@@ -34,27 +37,30 @@
     {
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt",
       "ok": true,
-      "count": 3946
+      "count": 4310
     },
     {
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/clash.yaml",
-      "ok": true,
-      "count": 3944
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "count": 0
     },
     {
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/singbox.json",
-      "ok": true,
-      "count": 3850
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "count": 0
     },
     {
       "url": "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/clash.yaml",
       "ok": true,
-      "count": 534
+      "count": 563
     },
     {
       "url": "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/v2ray.txt",
-      "ok": true,
-      "count": 534
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "count": 0
     }
   ]
 }
