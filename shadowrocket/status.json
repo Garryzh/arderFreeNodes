@@ -1,10 +1,11 @@
 {
-  "total": 5010,
+  "total": 4739,
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "count": 0
     },
     {
       "url": "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml",
@@ -14,11 +15,12 @@
     {
       "url": "https://raw.githubusercontent.com/WLget/V2Ray_configs_64/refs/heads/master/ConfigSub_list.txt",
       "ok": true,
-      "count": 9
+      "count": 19
     },
     {
       "url": "https://raw.githubusercontent.com/clashv2ray-hub/v2rayfree/refs/heads/main/v2ray.txt",
-      "ok": true,
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "count": 0
     },
     {
@@ -34,27 +36,28 @@
     {
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt",
       "ok": true,
-      "count": 1890
+      "count": 2069
     },
     {
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/clash.yaml",
       "ok": true,
-      "count": 1889
+      "count": 2067
     },
     {
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/singbox.json",
-      "ok": true,
-      "count": 1790
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "count": 0
     },
     {
       "url": "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/clash.yaml",
       "ok": true,
-      "count": 589
+      "count": 512
     },
     {
       "url": "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/v2ray.txt",
       "ok": true,
-      "count": 589
+      "count": 512
     }
   ]
 }
